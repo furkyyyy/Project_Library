@@ -1,0 +1,15 @@
+Z:\Desktop\OOP-Programming_24-25\project_bib\BibFurkan\BibFurkan\bin\Debug\net8.0\BibFurkan.exe
+Z:\Desktop\OOP-Programming_24-25\project_bib\BibFurkan\BibFurkan\bin\Debug\net8.0\BibFurkan.deps.json
+Z:\Desktop\OOP-Programming_24-25\project_bib\BibFurkan\BibFurkan\bin\Debug\net8.0\BibFurkan.runtimeconfig.json
+Z:\Desktop\OOP-Programming_24-25\project_bib\BibFurkan\BibFurkan\bin\Debug\net8.0\BibFurkan.dll
+Z:\Desktop\OOP-Programming_24-25\project_bib\BibFurkan\BibFurkan\bin\Debug\net8.0\BibFurkan.pdb
+Z:\Desktop\OOP-Programming_24-25\project_bib\BibFurkan\BibFurkan\obj\Debug\net8.0\BibFurkan.GeneratedMSBuildEditorConfig.editorconfig
+Z:\Desktop\OOP-Programming_24-25\project_bib\BibFurkan\BibFurkan\obj\Debug\net8.0\BibFurkan.AssemblyInfoInputs.cache
+Z:\Desktop\OOP-Programming_24-25\project_bib\BibFurkan\BibFurkan\obj\Debug\net8.0\BibFurkan.AssemblyInfo.cs
+Z:\Desktop\OOP-Programming_24-25\project_bib\BibFurkan\BibFurkan\obj\Debug\net8.0\BibFurkan.csproj.CoreCompileInputs.cache
+Z:\Desktop\OOP-Programming_24-25\project_bib\BibFurkan\BibFurkan\obj\Debug\net8.0\BibFurkan.dll
+Z:\Desktop\OOP-Programming_24-25\project_bib\BibFurkan\BibFurkan\obj\Debug\net8.0\refint\BibFurkan.dll
+Z:\Desktop\OOP-Programming_24-25\project_bib\BibFurkan\BibFurkan\obj\Debug\net8.0\BibFurkan.pdb
+Z:\Desktop\OOP-Programming_24-25\project_bib\BibFurkan\BibFurkan\obj\Debug\net8.0\BibFurkan.genruntimeconfig.cache
+Z:\Desktop\OOP-Programming_24-25\project_bib\BibFurkan\BibFurkan\obj\Debug\net8.0\ref\BibFurkan.dll
+Z:\Desktop\OOP-Programming_24-25\project_bib\BibFurkan\BibFurkan\bin\Debug\net8.0\Boeken.csv
